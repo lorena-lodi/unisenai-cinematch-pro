@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch Pro - Cadastro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">CineMatch <span>Pro</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Cadastrar</a></li>
+                <li><a href="catalogo.html">Videoteca</a></li>
+                <li><a href="https://www.imdb.com/chart/top/" target="_blank" rel="noopener noreferrer">Sugestões</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h1>Cadastrar Novo Filme</h1>
+            <p>Adicione seus filmes favoritos e monte sua videoteca pessoal personalizada.</p>
+            
+            <form id="form-filme" class="elegant-form">
+                <div class="form-group">
+                    <label for="titulo">Título do Filme:</label>
+                    <input type="text" id="titulo" required placeholder="Ex: Interstellar">
+                </div>
+
+                <div class="form-group">
+                    <label for="duracao">Duração (em minutos):</label>
+                    <input type="number" id="duracao" min="1" required placeholder="Ex: 169">
+                </div>
+
+                <div class="form-group">
+                    <label for="capaUrl">URL da Capa (Imagem):</label>
+                    <input type="url" id="capaUrl" required placeholder="https://exemplo.com/imagem.jpg">
+                </div>
+
+                <div class="form-group">
+                    <label for="youtubeId">ID do Trailer no YouTube:</label>
+                    <input type="text" id="youtubeId" required placeholder="Ex: zSWdZVtXT7E">
+                </div>
+
+                <button type="submit" class="btn-submit">Salvar Filme</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

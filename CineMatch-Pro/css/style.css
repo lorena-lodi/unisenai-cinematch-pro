@@ -1,0 +1,245 @@
+/* --- Variáveis e Reset --- */
+:root {
+    --bg-primary: #121214;
+    --bg-secondary: #202024;
+    --accent: #8257e5;
+    --text-main: #e1e1e6;
+    --text-support: #a8a8b3;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+/* --- Menu de Navegação --- */
+.navbar {
+    background-color: var(--bg-secondary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2rem;
+    box-shadow: var(--shadow);
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.navbar .logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--text-support);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent);
+}
+
+/* --- Layout Base (Container Centralizado) --- */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* --- Formulário Elegante --- */
+.form-section {
+    background: linear-gradient(145deg, #202024, #1a1a1e);
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.form-section h1 {
+    margin-bottom: 0.5rem;
+}
+
+.form-section p {
+    color: var(--text-support);
+    margin-bottom: 2rem;
+}
+
+.elegant-form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.elegant-form label {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.elegant-form input {
+    background-color: var(--bg-primary);
+    border: 2px solid #29292e;
+    border-radius: 4px;
+    color: var(--text-main);
+    padding: 0.8rem;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.elegant-form input:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.btn-submit {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: filter 0.3s;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    filter: brightness(1.1);
+}
+
+/* --- Layout do Catálogo --- */
+.catalog-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+@media(min-width: 768px) {
+    .catalog-layout {
+        display: grid;
+        grid-template-columns: 300px 1fr;
+    }
+}
+
+.stats-panel {
+    background-color: var(--bg-secondary);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    height: fit-content;
+}
+
+.stats-panel h2 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.stat-card {
+    background-color: var(--bg-primary);
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.stat-card h3 {
+    font-size: 0.9rem;
+    color: var(--text-support);
+}
+
+.stat-card p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+/* --- Grid de Filmes (Responsivo) --- */
+.movie-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media(min-width: 768px) {
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(min-width: 1024px) {
+    .movie-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* --- Card de Filme --- */
+.card {
+    background-color: var(--bg-secondary);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img-wrapper {
+    width: 100%;
+    height: 350px;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-duration {
+    color: var(--text-support);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+.card-video {
+    margin-top: auto;
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.card-video iframe {
+    width: 100%;
+    height: 180px;
+    border: none;
+    display: block;
+}

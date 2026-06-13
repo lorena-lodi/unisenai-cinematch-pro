@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch Pro - Minha Videoteca</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">CineMatch <span>Pro</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Cadastrar</a></li>
+                <li><a href="catalogo.html" class="active">Videoteca</a></li>
+                <li><a href="https://www.imdb.com/chart/top/" target="_blank" rel="noopener noreferrer">Sugestões</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container catalog-layout">
+        <aside class="stats-panel">
+            <h2>Estatísticas</h2>
+            <div class="stat-card">
+                <h3>Tempo Total Assistido</h3>
+                <p id="total-minutos">0 minutos</p>
+            </div>
+            <div class="stat-card">
+                <h3>Filmes Catalogados</h3>
+                <p id="total-filmes">0</p>
+            </div>
+        </aside>
+
+        <section class="catalog-section">
+            <h2>Meus Filmes</h2>
+            <div id="grid-catalogo" class="movie-grid">
+                <!-- Injeção dinâmica via display.js -->
+            </div>
+        </section>
+    </main>
+
+    <script src="js/display.js"></script>
+</body>
+</html>
